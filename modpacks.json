@@ -1389,21 +1389,21 @@
     },
     {
       "id": 1074,
-      "name": "七七小翔修仙世界0.3.377非官方",
-      "version": "2.0",
+      "name": "七七小翔修仙世界（非官方）",
+      "version": "0.3.377.40",
       "is_active": true,
       "release_date": "2026-11-28",
       "java_version": "25",
-      "total_mods": 170,
+      "total_mods": 193,
       "support_author_url": "https://wj.qq.com/s2/28774590/ur7w/",
       "description": "警告！该版本未经官方/广泛玩家测试，为MLSG手搓版，可能存在不稳定性。内置地图。",
-      "server_download_url": "QQXZ-2.0-Server.zip",
-      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/QQXZ/QQXZ-2.0-Client.zip",
+      "server_download_url": "QQXZ-0.3.377.40-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/QQXZ/QQXZ-0.3.377.40-Client.zip",
       "source_link": "https://bbsmc.net/modpack/qiqiandxiaoxiangxiuxian",
       "minimal_spec": "⬆️性能R3K【6G】",
       "recommend_spec": "⭐️至尊R5K【8G】",
       "core_type": "forge",
-      "core_version": "47.4.23",
+      "core_version": "47.4.29",
       "mc_version": "1.20.1"
     },
     {
@@ -1480,6 +1480,25 @@
       "recommend_spec": "⭐️至尊R5K【8G】",
       "core_type": "forge",
       "core_version": "47.4.6",
+      "mc_version": "1.20.1"
+    },
+    {
+      "id": 1079,
+      "name": "洪荒修仙录",
+      "version": "1.2.1",
+      "is_active": true,
+      "release_date": "2026-12-12",
+      "java_version": "17",
+      "total_mods": 222,
+      "support_author_url": "https://pd.qq.com/s/Netfwwlkuv",
+      "description": "依据 七七和小翔的修仙世界 与 潇湘宗门 及它们的附属二次开发的整合包，主要完成了性能优化，UI冲突，界面美化，全面汉化，BUG修复，小幅度魔改并编写了详尽的任务书",
+      "server_download_url": "HHXXL-1.2.1-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/HHXXL/HHXXL-1.2.1-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/honghuang",
+      "minimal_spec": "⭐️至尊R5K【8G】",
+      "recommend_spec": "⭐️至尊R5K【16G】",
+      "core_type": "forge",
+      "core_version": "47.4.23",
       "mc_version": "1.20.1"
     }
   ]
