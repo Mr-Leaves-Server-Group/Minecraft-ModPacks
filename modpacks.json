@@ -1526,7 +1526,7 @@
       "version": "2.5",
       "is_active": true,
       "release_date": "2026-12-18",
-      "java_version": "21",
+      "java_version": "25",
       "total_mods": 135,
       "support_author_url": "https://space.bilibili.com/3546810448612122",
       "description": "侏罗纪重生1.21.1版本，并没有被汉化且有很多生物ai上的bug，我使用gpt将其汉化以及修复，由于是使用ai进行修复的，如果不喜欢的请嘴下留情跳过此整合包即可。",
@@ -1538,6 +1538,25 @@
       "core_type": "neoforge",
       "core_version": "21.1.251",
       "mc_version": "1.21.1"
+    },
+    {
+      "id": 1082,
+      "name": "污染世界",
+      "version": "1.0",
+      "is_active": true,
+      "release_date": "2026-12-18",
+      "java_version": "17",
+      "total_mods": 104,
+      "support_author_url": "https://space.bilibili.com/696653236",
+      "description": "世界严重污染，你需要一步一步恢复生态让死寂之地重焕新生。",
+      "server_download_url": "WRSJ-1.0-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/WRSJ/WRSJ-1.0-Client.zip",
+      "source_link": "https://www.bilibili.com/video/BV11Q1LzQE9b",
+      "minimal_spec": "⬆️优享R3K【6G】",
+      "recommend_spec": "⭐️至尊R5K【8G】",
+      "core_type": "forge",
+      "core_version": "47.4.29",
+      "mc_version": "1.20.1"
     }
   ]
 }
