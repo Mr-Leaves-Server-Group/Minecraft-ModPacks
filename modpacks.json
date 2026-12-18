@@ -1519,6 +1519,25 @@
       "core_type": "forge",
       "core_version": "47.4.20",
       "mc_version": "1.20.1"
+    },
+    {
+      "id": 1081,
+      "name": "侏罗纪公园-重制版",
+      "version": "2.5",
+      "is_active": true,
+      "release_date": "2026-12-18",
+      "java_version": "21",
+      "total_mods": 135,
+      "support_author_url": "https://space.bilibili.com/3546810448612122",
+      "description": "侏罗纪重生1.21.1版本，并没有被汉化且有很多生物ai上的bug，我使用gpt将其汉化以及修复，由于是使用ai进行修复的，如果不喜欢的请嘴下留情跳过此整合包即可。",
+      "server_download_url": "ZLJGY-2.5-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/ZLJGY/ZLJGY-2.5-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/zlj",
+      "minimal_spec": "⬆️优享R3K【6G】",
+      "recommend_spec": "⭐️至尊R5K【8G】",
+      "core_type": "neoforge",
+      "core_version": "21.1.251",
+      "mc_version": "1.21.1"
     }
   ]
 }
