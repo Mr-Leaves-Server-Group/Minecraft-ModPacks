@@ -1557,6 +1557,25 @@
       "core_type": "forge",
       "core_version": "47.4.29",
       "mc_version": "1.20.1"
+    },
+    {
+      "id": 1083,
+      "name": "农夫乐事：全附属",
+      "version": "1.0",
+      "is_active": false,
+      "release_date": "2026-12-18",
+      "java_version": "17",
+      "total_mods": 130,
+      "support_author_url": "https://bbsmc.net/user/eleaze",
+      "description": "这是目前最完整的农夫乐事全家桶，集齐所有主流附属模组。你将种植上百种新作物，使用烧烤架、咖啡机、石磨等全新厨具，制作数百道菜肴、饮品与甜点。 从主世界到下界、末地，每个维度都有独特食材等你发掘。无论你想经营农场、开餐厅，还是成为全食谱制霸的厨神，这个包都能满足你。 放下剑，拿起锅。现在就下载，开启你的米其林之旅！",
+      "server_download_url": "NFLS-QFS-1.0-Server.zip",
+      "client_download_url": "NFLS-QFS-1.0-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/nflsq",
+      "minimal_spec": "⬆️优享R3K【6G】",
+      "recommend_spec": "⭐️至尊R5K【8G】",
+      "core_type": "forge",
+      "core_version": "47.4.6",
+      "mc_version": "1.20.1"
     }
   ]
 }
